@@ -11,11 +11,19 @@
     <meta name="author" content="CryoneX Space">
     <link rel="canonical" href="https://nilassarasa.xyz/">
 
+    <!-- Favicons & Browser / New Tab Shortcut Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#020205">
+
     <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:title" content="2027 A/L Countdown - Live Exam Timer">
     <meta property="og:description" content="Check how much time is left for the 2027 A/L exam in Sri Lanka. Live timer with background music and quotes.">
     <meta property="og:url" content="https://nilassarasa.xyz/">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://nilassarasa.xyz/icon-512.png">
 
     <style>
         * {
@@ -115,7 +123,7 @@
         .music-player-content {
             position: relative;
             z-index: 2;
-            background: rgba(13, 12, 28, 0.2); /* 80% transparent background (20% opacity) */
+            background: rgba(13, 12, 28, 0.2);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -414,17 +422,17 @@
             titleEl.appendChild(span);
         });
 
-       const bgPlaylist = [
-    "YTDown.com_YouTube_No-Copyright-Groove-Day-Hip-Hop-Beat-Gro_Media_7sUZbh_3m0Q_007_48k.m4a",
-    "YTDown.com_YouTube_NNX-LXSY-KONOSOO-No-Copyright-Thanks-NNX_Media_MOsQFsa6ZzI_005_48k.m4a",
-    "YTDown.com_YouTube_NNX-LXSY-HEMENESY-No-Copyright_Media_1fVQrSZV31k_005_48k.m4a",
-    "YTDown.com_YouTube_FULL-BASS-REMIX-Linkin-Park-In-The-End-N_Media_8YoHeuN0v0k_004_48k(1).m4a",
-    "YTDown.com_YouTube_Unknown-Brain-Say-Goodbye-ft-Marvin-Divi_Media_rdD-DMTWqU4_007_48k.m4a",
-    "YTDown.com_YouTube_Lost-Sky-Fearless-pt-II-feat-Chris-Linto_Media_S19UcWdOA-I_007_48k.m4a",
-    "YTDown.com_YouTube_Mortals-x-Royalty-Mashup-NCS-Copyright-F_Media_L-VMCv4Y9I8_007_48k.m4a",
-    "Warriyo - Mortals (feat. Laura Brehm) [NCS Release].mp3",
-    "Unknown Brain x Rival - Control (feat. Jex) [NCS Release].mp3",
-];
+        const bgPlaylist = [
+            "YTDown.com_YouTube_No-Copyright-Groove-Day-Hip-Hop-Beat-Gro_Media_7sUZbh_3m0Q_007_48k.m4a",
+            "YTDown.com_YouTube_NNX-LXSY-KONOSOO-No-Copyright-Thanks-NNX_Media_MOsQFsa6ZzI_005_48k.m4a",
+            "YTDown.com_YouTube_NNX-LXSY-HEMENESY-No-Copyright_Media_1fVQrSZV31k_005_48k.m4a",
+            "YTDown.com_YouTube_FULL-BASS-REMIX-Linkin-Park-In-The-End-N_Media_8YoHeuN0v0k_004_48k(1).m4a",
+            "YTDown.com_YouTube_Unknown-Brain-Say-Goodbye-ft-Marvin-Divi_Media_rdD-DMTWqU4_007_48k.m4a",
+            "YTDown.com_YouTube_Lost-Sky-Fearless-pt-II-feat-Chris-Linto_Media_S19UcWdOA-I_007_48k.m4a",
+            "YTDown.com_YouTube_Mortals-x-Royalty-Mashup-NCS-Copyright-F_Media_L-VMCv4Y9I8_007_48k.m4a",
+            "Warriyo - Mortals (feat. Laura Brehm) [NCS Release].mp3",
+            "Unknown Brain x Rival - Control (feat. Jex) [NCS Release].mp3",
+        ];
 
         let currentTrackIndex = Math.floor(Math.random() * bgPlaylist.length);
         const bgAudio = new Audio();
